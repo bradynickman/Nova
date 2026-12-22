@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nova — Explore more</title>
+<style>
+:root{--bg:#090b12;--panel:#111522;--panel2:#171d2d;--line:#252d42;--text:#f4f6ff;--muted:#929bb2;--accent:#8b7cff;--accent2:#38d6c5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 75% -10%,#25204c 0,transparent 32%),var(--bg);color:var(--text);font:15px Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button,input{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.side{border-right:1px solid var(--line);padding:25px 17px;background:#0c101aee}.brand{font-size:25px;font-weight:850;letter-spacing:-1px;margin:3px 12px 32px}.brand span{color:var(--accent)}.navlabel{color:#68738d;font-size:10px;font-weight:800;letter-spacing:1.5px;margin:22px 12px 9px}.nav button{display:flex;align-items:center;gap:12px;width:100%;padding:12px;border:0;border-radius:11px;background:transparent;color:#aeb7cb;text-align:left;margin:3px 0}.nav button.active,.nav button:hover{background:#1a2031;color:white}.ico{width:22px;text-align:center;font-size:17px}.sidebottom{position:absolute;bottom:20px;color:#69748c;font-size:12px;padding:0 12px}.main{padding:27px clamp(18px,4vw,55px);max-width:1500px;width:100%;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:28px}.welcome small{color:var(--muted)}h1{font-size:clamp(26px,4vw,39px);letter-spacing:-1.4px;margin:5px 0}.topright{display:flex;gap:10px}.pill{border:1px solid var(--line);background:#131929;color:#cbd3e7;border-radius:30px;padding:9px 13px;font-size:12px}.hero{border:1px solid #343052;background:linear-gradient(115deg,#211d42,#171b32 55%,#102a35);border-radius:20px;padding:clamp(22px,4vw,38px);position:relative;overflow:hidden;margin-bottom:25px}.hero:after{content:"✦";position:absolute;right:7%;top:4%;font-size:110px;color:#ffffff0b}.hero h2{font-size:clamp(24px,4vw,36px);margin:0 0 8px;letter-spacing:-1px}.hero p{color:#b5bdd2;margin:0 0 19px;max-width:540px;line-height:1.6}.primary{border:0;border-radius:10px;padding:11px 16px;background:var(--accent);color:white;font-weight:750}.sectionhead{display:flex;align-items:end;justify-content:space-between;margin:26px 0 13px}.sectionhead h2{font-size:19px;margin:0}.muted{color:var(--muted);font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{border:1px solid var(--line);background:linear-gradient(145deg,#151b2a,#101522);border-radius:15px;padding:17px;min-height:145px}.card .emoji{font-size:26px}.card h3{margin:13px 0 5px;font-size:15px}.card p{color:var(--muted);font-size:12px;line-height:1.5;margin:0}.card button{margin-top:14px;background:#252b43;border:1px solid #343d5a;color:#e9ecff;padding:8px 11px;border-radius:8px;font-size:12px}.view{display:none}.view.active{display:block}.panel{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:18px}.toolbar{display:flex;gap:8px;margin-bottom:13px}.field{width:100%;background:#0b101b;border:1px solid #303950;border-radius:10px;padding:12px;color:white;outline:none}.field:focus{border-color:var(--accent)}.toolbar button,.secondary{border:1px solid #303950;background:#1a2132;color:#e8ebf7;border-radius:10px;padding:0 14px}.browserframe{height:54vh;min-height:320px;background:white;border:1px solid #303950;border-radius:12px;overflow:hidden}.browserframe iframe{width:100%;height:100%;border:0;background:white}.note{font-size:12px;color:#8792aa;line-height:1.5;margin:11px 2px}.chat{height:55vh;min-height:330px;display:flex;flex-direction:column}.messages{flex:1;overflow:auto;padding:5px 2px}.msg{max-width:85%;padding:12px 14px;border-radius:13px;margin:9px 0;line-height:1.5;white-space:pre-wrap}.bot{background:#1b2233;border:1px solid #2b354e}.user{background:#5147a1;margin-left:auto}.sendrow{display:flex;gap:9px;margin-top:12px}.sendrow input{flex:1}.gamearea{margin-top:15px;min-height:190px;border:1px dashed #3a4561;border-radius:13px;padding:18px;display:grid;place-items:center;text-align:center}.gamearea button{margin:5px}.gamebtn{background:#202941;border:1px solid #3b4968;color:white;padding:10px 14px;border-radius:9px}.big{font-size:35px;font-weight:850;color:#b4aaff}.mobilemenu{display:none}
+@media(max-width:850px){.app{grid-template-columns:1fr}.side{position:sticky;top:0;z-index:5;border-right:0;border-bottom:1px solid var(--line);padding:10px 13px;display:flex;align-items:center;justify-content:space-between}.brand{margin:0;font-size:22px}.nav{display:flex;gap:4px}.nav button{width:auto;padding:9px}.nav button span:last-child{display:none}.navlabel,.sidebottom{display:none}.main{padding:20px 15px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.topright .pill{display:none}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.card{min-height:120px}.browserframe{height:48vh}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="side">
+  <div class="brand">NOVA<span>.</span></div>
+  <nav class="nav">
+    <div class="navlabel">WORKSPACE</div>
+    <button class="active" data-view="home"><span class="ico">⌂</span><span>Home</span></button>
+    <button data-view="games"><span class="ico">🎮</span><span>Games</span></button>
+    <button data-view="browser"><span class="ico">◎</span><span>Browser</span></button>
+    <button data-view="ai"><span class="ico">✦</span><span>AI Assistant</span></button>
+  </nav>
+  <div class="sidebottom">Nova · Your space to explore</div>
+</aside>
+<main class="main">
+  <header class="top"><div class="welcome"><small>YOUR DIGITAL PLAYGROUND</small><h1 id="pageTitle">Explore Nova.</h1></div><div class="topright"><span class="pill">✦ All in one place</span><span class="pill">● Online</span></div></header>
+  <section class="view active" id="home">
+    <div class="hero"><h2>One place. More to explore.</h2><p>Jump into a quick game, browse the web, or ask your AI assistant. Your next discovery starts here.</p><button class="primary" onclick="show('games')">Explore games →</button></div>
+    <div class="sectionhead"><h2>Pick your destination</h2><span class="muted">Choose a section</span></div>
+    <div class="cards">
+      <article class="card"><div class="emoji">🎮</div><h3>Games</h3><p>Play quick mini-games and challenge your high score.</p><button onclick="show('games')">Browse games →</button></article>
+      <article class="card"><div class="emoji">🌐</div><h3>Browser</h3><p>Enter a web address or search the web from Nova.</p><button onclick="show('browser')">Open browser →</button></article>
+      <article class="card"><div class="emoji">✦</div><h3>AI Assistant</h3><p>Chat with your Nova assistant and get help with ideas.</p><button onclick="show('ai')">Chat with AI →</button></article>
+    </div>
+  </section>
+  <section class="view" id="games">
+    <div class="sectionhead"><h2>Game library</h2><span class="muted">Mini-games</span></div>
+    <div class="cards">
+      <article class="card"><div class="emoji">⚡</div><h3>Reaction Test</h3><p>Wait for green, then click as fast as you can.</p><button onclick="reaction()">Play now</button></article>
+      <article class="card"><div class="emoji">🔢</div><h3>Number Guess</h3><p>Can you find the secret number from 1 to 100?</p><button onclick="guessGame()">Play now</button></article>
+      <article class="card"><div class="emoji">🧠</div><h3>Quick Math</h3><p>Solve a random math question before checking the answer.</p><button onclick="mathGame()">Play now</button></article>
+    </div>
+    <div class="gamearea" id="gamearea"><div><div class="big">Ready?</div><p class="muted">Choose a game above to start playing.</p></div></div>
+  </section>
+  <section class="view" id="browser">
+    <div class="sectionhead"><h2>Nova Browser</h2><span class="muted">Browse or search</span></div>
+    <div class="panel">
+      <form class="toolbar" id="browseForm"><input class="field" id="address" placeholder="Search or enter a website address…" autocomplete="off"><button class="primary" type="submit">Go</button></form>
+      <div class="browserframe"><iframe id="webframe" title="Browser preview" src="about:blank"></iframe></div>
+      <p class="note">Some websites block being displayed inside another site. If a page does not load here, use “Open in new tab” to visit it directly.</p>
+      <button class="secondary" onclick="openExternal()">↗ Open current page in new tab</button>
+    </div>
+  </section>
+  <section class="view" id="ai">
+    <div class="sectionhead"><h2>Nova AI</h2><span class="muted">Your assistant</span></div>
+    <div class="panel chat">
+      <div class="messages" id="messages"><div class="msg bot">Hey! I'm Nova AI. I can help brainstorm, explain things, or answer questions. What are we working on?</div></div>
+      <form class="sendrow" id="chatForm"><input class="field" id="chatInput" placeholder="Message Nova AI…" autocomplete="off"><button class="primary" type="submit">Send</button></form>
+    </div>
+    <p class="note">This starter version has a local demo assistant. To make it a real ChatGPT-powered assistant, connect a secure server/API integration; never put a private API key directly in this HTML file.</p>
+  </section>
+</main>
+</div>
+<script>
+const titles={home:'Explore Nova.',games:'Game library.',browser:'Browse the web.',ai:'Ask Nova AI.'};
+function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));document.getElementById('pageTitle').textContent=titles[id];}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
+let currentUrl='';
+function getUrl(q){q=q.trim();if(!q)return '';if(/^https?:\/\//i.test(q))return q;if(/^[\w-]+(\.[\w-]+)+(\/.*)?$/.test(q))return 'https://'+q;return 'https://duckduckgo.com/?q='+encodeURIComponent(q)}
+document.getElementById('browseForm').addEventListener('submit',e=>{e.preventDefault();currentUrl=getUrl(document.getElementById('address').value);if(currentUrl)document.getElementById('webframe').src=currentUrl});
+function openExternal(){if(currentUrl)window.open(currentUrl,'_blank','noopener,noreferrer')}
+const area=document.getElementById('gamearea');
+function reaction(){area.innerHTML='<div><div class="big">Wait for green…</div><p class="muted">Click the box when it turns green.</p><button class="gamebtn" id="reactBtn">Wait…</button></div>';let b=document.getElementById('reactBtn'),start=0,ready=false,done=false;let delay=1500+Math.random()*3500;let timer=setTimeout(()=>{ready=true;start=Date.now();b.textContent='CLICK NOW!';b.style.background='#16865c'},delay);b.onclick=()=>{if(done)return;if(!ready){clearTimeout(timer);b.textContent='Too soon — try again';done=true;return}done=true;b.textContent='Your time: '+(Date.now()-start)+' ms'};}
+function guessGame(){let n=Math.floor(Math.random()*100)+1,tries=0;area.innerHTML='<div><div class="big">Guess 1–100</div><p class="muted" id="hint">Enter your guess below.</p><form id="guessForm" class="toolbar"><input class="field" id="guess" type="number" min="1" max="100" placeholder="Your guess"><button class="primary">Guess</button></form></div>';document.getElementById('guessForm').onsubmit=e=>{e.preventDefault();let v=Number(document.getElementById('guess').value);tries++;document.getElementById('hint').textContent=v===n?'Correct! You got it in '+tries+' tries.':v<n?'Too low — try again.':'Too high — try again.';};}
+function mathGame(){let a=Math.floor(Math.random()*12)+2,b=Math.floor(Math.random()*12)+2,ans=a*b;area.innerHTML='<div><div class="big">'+a+' × '+b+' = ?</div><p class="muted">Type your answer and check it.</p><form id="mathForm" class="toolbar"><input class="field" id="mathAnswer" type="number" placeholder="Answer"><button class="primary">Check</button></form><p id="mathHint" class="muted"></p></div>';document.getElementById('mathForm').onsubmit=e=>{e.preventDefault();document.getElementById('mathHint').textContent=Number(document.getElementById('mathAnswer').value)===ans?'Correct! Nice work.':'Not quite — give it another try.';};}
+document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();let input=document.getElementById('chatInput'),q=input.value.trim();if(!q)return;let box=document.getElementById('messages');let u=document.createElement('div');u.className='msg user';u.textContent=q;box.appendChild(u);input.value='';let r=document.createElement('div');r.className='msg bot';r.textContent=demoReply(q);box.appendChild(r);box.scrollTop=box.scrollHeight;});
+function demoReply(q){let s=q.toLowerCase();if(s.includes('hello')||s.includes('hi'))return 'Hey! What would you like to explore today?';if(s.includes('idea'))return 'Here are three ways to start: pick a topic, decide who it is for, and make one small version you can test. Want to brainstorm a specific idea?';if(s.includes('website'))return 'A good website starts with a clear purpose, simple navigation, and a feature people can use right away. Nova already has games, browsing, and this chat demo.';return 'Good question! This Nova preview is using demo replies, so I cannot generate a full AI answer yet. Connect a secure AI backend to enable real ChatGPT-style responses.';}
+</script>
+</body></html>
